@@ -5,6 +5,7 @@ A pi extension that shows the current distrobox container name in the status bar
 ## Project Structure
 
 - `distrobox-status.ts` — single-file pi extension
+- `package.json` — pi package manifest (for npm/git distribution)
 - `LICENSE` — Apache 2.0
 - `README.md` — docs
 - `AGENTS.md` — this file

@@ -8,7 +8,21 @@ When outside a distrobox, nothing is shown.
 
 ## Installation
 
-### Auto-discovery (symlink)
+### Via pi install (recommended for published packages)
+
+```bash
+pi install git:github.com/<your-user>/pi-distrobox-status
+```
+
+Or after publishing to npm:
+
+```bash
+pi install npm:pi-distrobox-status
+```
+
+Then run `/reload` inside pi.
+
+### Local development (symlink)
 
 ```bash
 ln -s ~/projects/pi-distrobox-status/distrobox-status.ts ~/.pi/agent/extensions/distrobox-status.ts
@@ -38,7 +52,24 @@ The extension checks for distrobox in this order:
 
 - `/distrobox` — shows a notification with the current container status
 
+## Publishing
+
+This is a [pi package](https://pi.dev/packages). Publish to npm:
+
+```bash
+npm publish
+```
+
+Then anyone can install it:
+
+```bash
+pi install npm:pi-distrobox-status
+```
+
 ## Files
 
 - `distrobox-status.ts` — the extension
+- `package.json` — pi package manifest for distribution
 - `README.md` — this file
+- `LICENSE` — Apache 2.0
+- `AGENTS.md` — agent context
