@@ -33,9 +33,7 @@ export default function (pi: ExtensionAPI) {
 				name = process.env.HOSTNAME || "distrobox";
 			}
 
-			ctx.ui.setStatus("distrobox",
-				ctx.ui.theme.fg("muted", `📦 ${name.trim()}`),
-			);
+			ctx.ui.setStatus("distrobox", ctx.ui.theme.fg("muted", `📦 ${name.trim()}`));
 		} catch {
 			ctx.ui.setStatus("distrobox", undefined);
 		}
@@ -53,18 +51,10 @@ export default function (pi: ExtensionAPI) {
 		description: "Show current distrobox container name",
 		handler: async (_args, ctx) => {
 			if (process.env.DISTROBOX_ENTER_PATH) {
-				const name = process.env.DISTROBOX_CONTAINER_NAME
-					|| process.env.HOSTNAME
-					|| "distrobox";
-				ctx.ui.notify(
-					ctx.ui.theme.fg("muted", `📦 Inside distrobox: ${name.trim()}`),
-					"info",
-				);
+				const name = process.env.DISTROBOX_CONTAINER_NAME || process.env.HOSTNAME || "distrobox";
+				ctx.ui.notify(ctx.ui.theme.fg("muted", `📦 Inside distrobox: ${name.trim()}`), "info");
 			} else {
-				ctx.ui.notify(
-					ctx.ui.theme.fg("dim", "Not inside a distrobox container"),
-					"info",
-				);
+				ctx.ui.notify(ctx.ui.theme.fg("dim", "Not inside a distrobox container"), "info");
 			}
 		},
 	});

@@ -1,18 +1,26 @@
 {
-  "name": "pi-distrobox-status",
-  "version": "1.0.0",
-  "description": "Pi extension that shows the current distrobox container name in the status bar",
-  "keywords": ["pi-package", "pi-extension", "distrobox", "container", "status"],
-  "license": "Apache-2.0",
-  "author": "",
-  "type": "module",
-  "pi": {
-    "extensions": ["./distrobox-status.ts"]
-  },
-  "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
-  },
-  "engines": {
-    "node": ">=18"
-  }
+	"name": "pi-distrobox-status",
+	"version": "1.0.0",
+	"description": "Pi extension that shows the current distrobox container name in the status bar",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"distrobox",
+		"container",
+		"status"
+	],
+	"license": "Apache-2.0",
+	"author": "",
+	"type": "module",
+	"pi": {
+		"extensions": [
+			"./distrobox-status.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"engines": {
+		"node": ">=18"
+	}
 }
