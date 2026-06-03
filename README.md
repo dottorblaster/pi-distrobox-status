@@ -36,7 +36,7 @@ Add to `~/.pi/settings.json` or `.pi/settings.json`:
 
 ```json
 {
-	"extensions": ["~/projects/pi-distrobox-status/distrobox-status.ts"]
+  "extensions": ["~/projects/pi-distrobox-status/distrobox-status.ts"]
 }
 ```
 
