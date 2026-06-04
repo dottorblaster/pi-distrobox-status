@@ -34,3 +34,19 @@ The status text is styled with `ctx.ui.theme.fg("muted", ...)` so it matches oth
 Edit `distrobox-status.ts`, then run `/reload` inside pi or restart pi to test changes.
 
 The extension is symlinked at `~/.pi/agent/extensions/distrobox-status.ts` pointing to this repo.
+
+## Commits
+
+Use [conventional commits](https://www.conventionalcommits.org/):
+
+| Prefix   | When to use                     |
+|----------|----------------------------------|
+| `feat:`  | New features                    |
+| `fix:`   | Bug fixes                       |
+| `refactor:` | Code restructuring          |
+| `docs:`  | Documentation changes           |
+| `chore:` | Tooling, formatting, config     |
+| `build:` | Build system, dependencies      |
+| `test:`  | Tests                           |
+
+Example: `feat: add distrobox status indicator in footer`
