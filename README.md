@@ -11,7 +11,7 @@ When outside a distrobox, nothing is shown.
 ### Via pi install (recommended for published packages)
 
 ```bash
-pi install git:github.com/<your-user>/pi-distrobox-status
+pi install git:github.com/dottorblaster/pi-distrobox-status
 ```
 
 Or after publishing to npm:
